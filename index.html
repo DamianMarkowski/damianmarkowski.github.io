@@ -127,10 +127,13 @@
         </main>
 
         <footer class="footer">
-            <!-- Copyright range is 2013–present -->
-            <p>&copy; 2013–2026 Damian Markowski</p>
+            <p>&copy; 2013–<span id="currentYear"></span> Damian Markowski</p>
         </footer>
     </div>
+
+    <script>
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+    </script>
 
     <!-- Google tag (gtag.js) — after the card so it does not compete with LCP -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-R76VSBCFWX"></script>
